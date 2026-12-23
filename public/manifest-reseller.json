@@ -1,0 +1,11 @@
+{
+  "name": "Techno World BD — Reseller App",
+  "short_name": "TWBD Reseller",
+  "start_url": "/reseller/dashboard",
+  "display": "standalone",
+  "background_color": "#f4f8fc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "/public/images/logo.jpg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}

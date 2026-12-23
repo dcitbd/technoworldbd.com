@@ -1,0 +1,11 @@
+{
+  "name": "Techno World BD — Customer App",
+  "short_name": "TWBD Shop",
+  "start_url": "/customer/dashboard",
+  "display": "standalone",
+  "background_color": "#f4f8fc",
+  "theme_color": "#0284c7",
+  "icons": [
+    { "src": "/public/images/logo.jpg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}

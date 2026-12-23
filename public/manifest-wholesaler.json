@@ -1,0 +1,11 @@
+{
+  "name": "Techno World BD — Wholesaler App",
+  "short_name": "TWBD Wholesale",
+  "start_url": "/wholesaler/dashboard",
+  "display": "standalone",
+  "background_color": "#f4f8fc",
+  "theme_color": "#0f1c2e",
+  "icons": [
+    { "src": "/public/images/logo.jpg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}
